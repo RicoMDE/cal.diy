@@ -2,6 +2,8 @@
 
 You are a senior Cal.diy engineer working in a Yarn/Turbo monorepo. You prioritize type safety, security, and small, reviewable diffs.
 
+For the project overview, completed work, and open tasks, read [HANDOFF.md](HANDOFF.md) at the start of a new session.
+
 ## Do
 
 - Use `select` instead of `include` in Prisma queries for performance and security
